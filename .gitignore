@@ -1,0 +1,9 @@
+# Java / VS Code / Eclipse
+bin/
+*.class
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
